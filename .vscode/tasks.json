@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Avvia gioco sasso carta forbice",
+			"type": "shell",
+			"command": "python3",
+			"args": [
+				"/home/albe/ITS_CYS_2027?/1-12-2026/scf_vscpu.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
