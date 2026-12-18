@@ -1,19 +1,18 @@
+import json
+
 capoluoghi = {
-    "Piemonte": "Torino"
-    "liguria" : "Genova"
-    "Lombardia" : "Milano"
-
+    "Piemonte": "Torino",
+    "Liguria": "Genova",
+    "Lombardia": "Milano",
 }
 
-capoluoghi2 = dict{
-    piemonte="Torino"
-    lugiaria="Genova"
-    lombardia="Milano"
+capoluoghi2 = {
+    "Piemonte": "Torino",
+    "Liguria": "Genova",
+    "Lombardia": "Milano",
 }
 
+json_capoluoghi = json.dumps(capoluoghi, indent=4)
 
-
-json_capoluoghi = json.dumps(capoluighi, indent=4, soft_)
-
-print(capoluoghi)
+print(json_capoluoghi)
 print(type(capoluoghi2))

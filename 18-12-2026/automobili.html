@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automobili</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Automobili</h1>
+        <table id="tabella_automobili">
+
+            <thead>
+
+                <tr>
+                    <th>Marca</th>
+                    <th>Modello</th>
+                    <th>Cilindrata</th>
+                    <th>Posti</th>
+                    <th>Prezzo</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    
+    <script>    
+    const URL = 'http://127.0.0.1:8000/automobili'
+    
+    fetch(URL)
+    .then(risposta => risposta.json())
+    .then(collezione_auto => {
+        for (auto of collezione_auto){
+            const riga = document.createElement('tr')
+            
+            riga.innerHTML = `
+            <td>${auto.marca}</td>
+            <td>${auto.modello}</td>
+                <td>${auto.cilindrata}</td>
+                <td>${auto.posti}</td>
+                <td>${auto.prezzo}</td>
+                `
+                document.querySelector('#tabella_automobili tbody').appendChild(riga)
+            }
+        })
+    </script>
+    </body>
+    </html>
